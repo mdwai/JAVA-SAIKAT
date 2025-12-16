@@ -1,5 +1,6 @@
-import java.lan
-public class Solution
+package ZigZagConversion;
+import java.util.*;
+public class ZigZagConversion
 {
     public String convert(String s, int numRows)
     {
